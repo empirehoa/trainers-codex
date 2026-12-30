@@ -186,7 +186,7 @@ gating and a URL-deeplink fallback for Printful).
 ## Quickstart
 
 ```bash
-git clone https://github.com/empirehoa/trainers-codex.git
+git clone https://github.com/Nukacola87/trainers-codex.git
 cd trainers-codex
 pnpm install
 pnpm dev                    # http://localhost:5173 — Vite HMR
